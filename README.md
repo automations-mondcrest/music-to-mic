@@ -3,7 +3,7 @@
 Play music from your browser (or any app) into a voice call, together with your mic, on Windows.
 A simple alternative to Voicemeeter: one window, one Start button.
 
-A quality-of-life project by **Mondcrest Automations**.
+A quality-of-life project by **[Mondcrest Automations](https://mondcrest.com)**, an AI automation agency.
 
 <p align="center"><img src="docs/screenshot.png" alt="Music to Mic window" width="380"></p>
 
@@ -95,5 +95,5 @@ Contributions welcome: open an issue or a pull request.
 
 ## License
 
-MIT, Copyright (c) 2026 Mondcrest Automations. See [LICENSE](LICENSE).
+MIT, Copyright (c) 2026 [Mondcrest Automations](https://mondcrest.com). See [LICENSE](LICENSE).
 VB-Audio Virtual Cable is a separate product by VB-Audio Software with its own licence.
